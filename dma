@@ -1,0 +1,58 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guns.lol Replica</title>
+    <style>
+        /* Dark theme with retro monospace font */
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #000;
+            color: #0f0; /* Green terminal-like text */
+            font-family: 'Courier New', monospace;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        .container {
+            text-align: center;
+            opacity: 0;
+            animation: fadeIn 2s ease-in forwards; /* Subtle fade-in animation */
+        }
+
+        @keyframes fadeIn {
+            to { opacity: 1; }
+        }
+
+        h1 {
+            font-size: 4rem;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            margin: 0;
+            text-shadow: 0 0 10px #0f0; /* Glowing effect */
+        }
+
+        p {
+            font-size: 1.2rem;
+            margin-top: 1rem;
+            opacity: 0.8;
+        }
+
+        /* Responsive for mobile */
+        @media (max-width: 768px) {
+            h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Guns.lol</h1>
+        <p>Level 1: Locked and Loaded</p>
+    </div>
+</body>
+</html>
